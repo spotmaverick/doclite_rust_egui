@@ -1,6 +1,6 @@
 # Doc Lite（Rust 重写版）
 
-Windows 端 Markdown 编辑器。原版是 Electron + ProseMirror（`D:\PC_DATA\workspace\md_editor`，0.47/0.4.7），
+Windows 端 Markdown 编辑器。原版是 Electron + ProseMirror（github.com/spotmaverick/doclite，0.47/0.4.7），
 本仓库是用 Rust + egui 重写的原生实现，目标是在保持原版视觉与操作手感的前提下，把体积压到几 MB、启动瞬开、无控制台窗口。
 
 ## 技术栈
